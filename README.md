@@ -16,6 +16,13 @@
 
 ---
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/26d1c234-b50a-4b78-b451-53ad9d1a25ab" width="280" alt="Главный экран поиска" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d300e607-5865-4aa7-95c3-b27cb3fb745a" width="280" alt="Сравнение цен" />
+</p>
+
 ## Что умеет приложение
 
 **Экономька** помогает перед походом в магазин быстро узнать, в какой точке района нужный товар прямо сейчас стоит дешевле, есть ли на него скидка и остался ли он на полке.
