@@ -15,13 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/evrobabka/Ekonomka/releases/latest">
-    <img src="https://img.shields.io/badge/Скачать_APK-Releases-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK" />
-  </a>
-  &nbsp;
-  <a href="https://web.tribute.tg/d/WLx">
-    <img src="https://img.shields.io/badge/Donate-Tribute-EA580C?style=for-the-badge&logo=telegram&logoColor=white" alt="Donate" />
-  </a>
+  <a href="https://github.com/evrobabka/Ekonomka/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_APK-16A34A?style=for-the-badge&logo=android&logoColor=white" height="32" alt="Скачать APK" /></a>&nbsp;&nbsp;<a href="https://t.me/ekonomkaofficial"><img src="https://img.shields.io/badge/TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white" height="32" alt="Telegram" /></a>&nbsp;&nbsp;<a href="https://web.tribute.tg/d/WLx"><img src="https://img.shields.io/badge/DONATE-EA580C?style=for-the-badge&logo=buymeacoffee&logoColor=white" height="32" alt="На чай бабушке" /></a>
 </p>
 
 ---
