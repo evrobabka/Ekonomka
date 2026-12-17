@@ -14,6 +14,16 @@
   <img src="https://img.shields.io/badge/AI-On--Device%20ONNX-black" alt="On-Device AI" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/evrobabka/Ekonomka/releases/latest">
+    <img src="https://img.shields.io/badge/Скачать_APK-Releases-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK" />
+  </a>
+  &nbsp;
+  <a href="https://web.tribute.tg/d/WLx">
+    <img src="https://img.shields.io/badge/Donate-Tribute-EA580C?style=for-the-badge&logo=telegram&logoColor=white" alt="Donate" />
+  </a>
+</p>
+
 ---
 
 
